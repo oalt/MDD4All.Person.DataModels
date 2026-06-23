@@ -20,7 +20,5 @@ namespace MDD4All.Person.DataModels
         [Display(Name = "DisplayName_Description", ResourceType = typeof(Resources.Person))]
         [DataType(DataType.MultilineText)]
         public string Description { get; set; } = string.Empty;
-
-        public string[] Test { get; set; }
     }
 }
